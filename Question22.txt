@@ -1,0 +1,3 @@
+Question 22
+
+List each city and the number of students living in that city.

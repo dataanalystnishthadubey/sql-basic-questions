@@ -1,0 +1,3 @@
+Question 16
+
+Count how many students are in the students table.

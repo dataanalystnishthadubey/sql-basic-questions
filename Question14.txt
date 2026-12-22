@@ -1,0 +1,3 @@
+Question 14
+
+Display all enrollments for the semester 'Fall 2024'.

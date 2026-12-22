@@ -1,0 +1,3 @@
+Question 24
+
+List each student_id and the number of courses they have enrolled in.

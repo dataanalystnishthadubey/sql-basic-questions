@@ -1,0 +1,3 @@
+Question 6
+
+Display the names of all courses from the courses table.

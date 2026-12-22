@@ -1,0 +1,3 @@
+Question 3
+
+Find the student whose student_id is 10. Display their first name and last name.

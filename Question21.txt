@@ -1,0 +1,3 @@
+Question 21
+
+Display the total number of credits for courses offered in the Science department.

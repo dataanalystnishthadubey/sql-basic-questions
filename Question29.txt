@@ -1,0 +1,3 @@
+Question 29
+
+Display all students together with their course names for courses in the semester 'Spring 2024'.

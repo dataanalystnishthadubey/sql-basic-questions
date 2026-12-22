@@ -1,0 +1,3 @@
+Question 20
+
+Calculate the average grade in the enrollments table.
