@@ -1,0 +1,3 @@
+Question 7
+
+Find all courses that belong to the Computer Science department.

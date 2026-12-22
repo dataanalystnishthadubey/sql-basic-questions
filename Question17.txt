@@ -1,0 +1,3 @@
+Question 17
+
+Count how many courses belong to the Mathematics department.

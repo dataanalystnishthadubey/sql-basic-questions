@@ -1,0 +1,3 @@
+Question 23
+
+List each department and the number of courses in that department.

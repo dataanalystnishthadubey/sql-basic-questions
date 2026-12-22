@@ -1,0 +1,3 @@
+Question 13
+
+Display the names of students who are not from Mumbai.

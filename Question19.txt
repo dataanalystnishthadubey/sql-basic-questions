@@ -1,0 +1,3 @@
+Question 19
+
+Find the highest grade in the enrollments table.
