@@ -1,0 +1,11 @@
+- SELECT, WHERE, ORDER BY, DISTINCT
+- GROUP BY, HAVING, aggregate functions
+- All types of JOINs
+- Subqueries and correlated subqueries
+- CTEs and recursive CTE basics
+- Window functions: RANK, DENSE_RANK, ROW_NUMBER, LAG, LEAD
+- CASE WHEN, NULL handling
+- Date and string functions
+- Views, temporary tables
+- Query optimization and execution plans
+- Business-oriented SQL problem solving
