@@ -1,1 +1,2 @@
 -- Write your SQL answer below.
+SELECT*FROM COURSES ORDER BY COURSE_NAME ASC;
